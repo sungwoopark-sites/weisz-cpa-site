@@ -1,0 +1,37 @@
+{
+  "business_name": "Weisz & Weisz CPA's Inc.",
+  "phone": "(949) 455-2777",
+  "email": "admin@aweiszact.com",
+  "address": "23193 La Cadena Dr, #104, Laguna Hills, CA 92653",
+  "tagline": "An Important Step toward Financial Success",
+  "about": [
+    "We are a full-service accounting firm dedicated to providing our clients with professional, personalized services and guidance in a wide range of financial and business needs. We strive to establish long-term relationships and see our clients grow and succeed.",
+    "Weisz & Weisz CPA's Inc. has been providing specialized small business and individual tax services in Orange County and Los Angeles for over 25 years."
+  ],
+  "years_in_business": "25+",
+  "services": [
+    "Corporate Income Tax",
+    "Individual Income Tax",
+    "Bookkeeping",
+    "Partnership Income Tax",
+    "Retirement Planning",
+    "Trust Income Tax",
+    "IRS Representation",
+    "Insurance Planning"
+  ],
+  "service_area": "Orange County and Los Angeles",
+  "testimonials": [],
+  "brand_colors": {
+    "primary": "#2c5282",
+    "secondary": "#e8b04b",
+    "light": "#f7fafc"
+  },
+  "images_downloaded": [
+    "assets/images/hero-tax.webp",
+    "assets/images/about.webp",
+    "assets/images/logo.webp",
+    "assets/images/logo-photo.webp"
+  ],
+  "original_site": "https://www.aweiszact.com/",
+  "notes": "Wix site with JS-rendered content. Business info visible in page source. No testimonials rendered in HTML source (testimonial section exists but content not visible). Phone, email, address extracted from source. Services list partially rendered: 8 services found. No team member names found in source. Lead notes indicate 47 Yelp reviews exist but not on original site."
+}
